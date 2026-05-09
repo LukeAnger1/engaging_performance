@@ -53,6 +53,21 @@ ln -s $(which clang++-6106) ~/bin/clang++
 export PATH=~/bin:$PATH
 ```
 
+5. Install needed dependencies for other things
+
+```
+apt-get update
+apt-get install -y --no-install-recommends \
+    openjdk-17-jre \
+    openjdk-17-jdk \
+    python3 \
+    python3-dev \
+    python3-pip \
+    python3-setuptools \
+    python3-wheel \
+    tcl
+```
+
 To simplify container opening everytime you SSH into, you can modify the ~/.bashrc file with
 
 ```
